@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Voting System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🗳️ Online Voting System</h1>
+  
+  <a href="admin.html">
+  <button>👨‍💼 Admin Login</button>
+</a>
+  
+ <!-- Login -->
+<div id="login" class="card">
+  <h2>Login</h2>
+  <input type="text" id="name" placeholder="Enter Name">
+  <input type="text" id="roll" placeholder="Enter Roll Number">
+  <button onclick="login()">Enter</button>
+</div>
+
+<!-- Voting -->
+<div id="votingSection" class="card hidden">
+  <h2>Vote Your Candidate</h2>
+
+  <button onclick="vote('A')">Candidate A</button>
+  <button onclick="vote('B')">Candidate B</button>
+  <button onclick="vote('C')">Candidate C</button>
+    </div>
+
+
+  <!-- Results -->
+  <div id="results" class="card hidden"></div>
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
